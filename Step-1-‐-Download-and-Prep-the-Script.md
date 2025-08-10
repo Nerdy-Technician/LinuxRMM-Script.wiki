@@ -1,10 +1,26 @@
-- Step 1 - Download and Prep the Script
+# 🔑 Logging in to MeshCentral and Running the Install Script
 
-     Log in to your server, and once you're in, run
- 
-     ```wget https://raw.githubusercontent.com/Brandon-Roff/LinuxRMM-Script/refs/heads/main/rmmagent-linux.sh ```
+## 1️⃣ Log in to Your Server
+Access your server via SSH:
 
-     Now make the file executable 
+```bash
+ssh user@your-server-ip
+```
 
-     ```sudo chmod 655 rmmagent-linux.sh```
+---
 
+## 2️⃣ Download the Tactical RMM MeshCentral Agent Script
+Use `wget` to download the installer script directly from the repository:
+
+```bash
+wget https://raw.githubusercontent.com/Brandon-Roff/LinuxRMM-Script/refs/heads/main/rmmagent-linux.sh
+```
+
+---
+
+## 3️⃣ Make the Script Executable
+Before running it, ensure the script has execution permissions:
+
+```bash
+sudo chmod 755 rmmagent-linux.sh
+```
