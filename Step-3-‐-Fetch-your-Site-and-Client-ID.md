@@ -1,5 +1,3 @@
-# 📋 Finding Client and Site IDs in Tactical RMM
-
 ## 1️⃣ Log in to Your Tactical RMM Instance
 Open your Tactical RMM instance (e.g. `https://trmm.example.com`) and log in with your account credentials.
 
