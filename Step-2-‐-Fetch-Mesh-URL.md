@@ -1,5 +1,7 @@
 ## 1️⃣ Log in to MeshCentral
-Log in to your MeshCentral panel using the credentials generated during your **Tactical RMM** installation.  
+Log in to your MeshCentral panel using the credentials generated during your **Tactical RMM** installation. 
+
+⚠️  This will often be random name if you see something like admin_1 or your TRMM Usernme you must log out and use mesh default details ⚠️ 
 
 ![MeshCentral Login](https://github.com/user-attachments/assets/00dc0ed5-c3de-4a51-9802-c4c9822d7fdc)
 
